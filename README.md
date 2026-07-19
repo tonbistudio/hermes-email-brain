@@ -1,6 +1,6 @@
 # hermes-email-brain
 
-Give your [Hermes](https://github.com/hermes-agent) agent's second brain an inbox: a daily cron job reads your Gmail through the [Google Workspace CLI (`gws`)](https://github.com/googleworkspace/cli), and files it into [GBrain](https://github.com/garrytan/gbrain) as typed, graph-linked pages — people, asks, action items — with a citation trail back to the original message.
+Give your [Hermes](https://github.com/NousResearch/hermes-agent) agent's second brain an inbox: a daily cron job reads your Gmail through the [Google Workspace CLI (`gws`)](https://github.com/googleworkspace/cli), and files it into [GBrain](https://github.com/garrytan/gbrain) as typed, graph-linked pages — people, asks, action items — with a citation trail back to the original message.
 
 ```
 ┌─────────────┐    ┌──────────────────┐    ┌──────────────────┐    ┌─────────┐
